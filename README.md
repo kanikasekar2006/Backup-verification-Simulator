@@ -110,7 +110,7 @@ GEMINI_API_KEY=YOUR_API_KEY
 
 ## Run Instructions 
 
-streamlit run ui/app.py
+streamlit run /app.py
 
 Upload:
 
