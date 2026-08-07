@@ -1,12 +1,18 @@
-from google import genai
+from openai import OpenAI
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
-client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
+api_key = os.getenv("XAI_API_KEY")
+if not api_key:
+    raise SystemExit("XAI_API_KEY is not configured.")
 
-models = client.models.list()
+client = OpenAI(api_key=api_key, base_url="https://api.x.ai/v1")
 
-for m in models:
-    print(m.name)
+try:
+    models = client.models.list()
+    for model in models:
+        print(getattr(model, "id", getattr(model, "name", str(model))))
+except Exception as exc:
+    print(f"[Grok model check error]: {exc}")

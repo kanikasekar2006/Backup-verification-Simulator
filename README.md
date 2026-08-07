@@ -75,7 +75,7 @@ Backup Verification Simulator automates the verification process by validating b
 
 ### AI Integration
 
-* Google Gemini API
+* xAI Grok API
 
 ### Frontend
 
@@ -106,11 +106,11 @@ pip install -r requirements.txt
 
 env
 
-GEMINI_API_KEY=YOUR_API_KEY
+XAI_API_KEY=YOUR_API_KEY
 
 ## Run Instructions 
 
-streamlit run ui/app.py
+streamlit run app.py
 
 Upload:
 
@@ -146,15 +146,18 @@ Dashboard
  1. Input files are CSV.
 2. Original dataset is source of truth.
 3. Users upload valid CSV files.
-4. Internet available for Gemini API.
+4. Internet available for xAI Grok API.
 
 ## limitations
 
 1. CSV files only.
 2. Large files may take longer.
-3. Gemini API quota limitations.
+3. xAI API quota limitations.
 4. Depends on AI service availability.
 5. Proof-of-concept implementation.
 
 ## Demo video link
 https://drive.google.com/drive/folders/1k1epGrT50wWkAcic1h5HpWzo6n3FO279?usp=drive_link
+
+## Deploy link
+https://backup-verification-simulator-cal4xlbisyvhs2wv2jy8pa.streamlit.app/
